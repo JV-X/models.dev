@@ -1,0 +1,26 @@
+name = "Google: Gemini 2.5 Flash Lite (batch)"
+description = "Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family, optimized for ultra-low latency and cost efficiency. It offers improved throughput, faster token generation, and better performance..."
+family = "gemini"
+release_date = "2025-07-22"
+last_updated = "2025-07-22"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = false
+reasoning_options = []
+
+[cost]
+input = 0.05
+output = 0.2
+reasoning = 0.2
+cache_read = 0.01
+
+[limit]
+context = 1_048_576
+output = 65_535
+
+[modalities]
+input = ["text", "image", "pdf", "audio", "video"]
+output = ["text"]

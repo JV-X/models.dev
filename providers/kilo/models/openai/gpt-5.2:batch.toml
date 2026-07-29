@@ -1,0 +1,28 @@
+name = "OpenAI: GPT-5.2 (batch)"
+description = "GPT-5.2 is the latest frontier-grade model in the GPT-5 series, offering stronger agentic and long context perfomance compared to GPT-5.1. It uses adaptive reasoning to allocate computation dynamically, responding quickly..."
+family = "gpt"
+release_date = "2025-12-10"
+last_updated = "2025-12-10"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["none", "low", "medium", "high", "xhigh", "max"]
+
+[cost]
+input = 0.875
+output = 7
+cache_read = 0.0875
+
+[limit]
+context = 400_000
+output = 128_000
+
+[modalities]
+input = ["pdf", "image", "text"]
+output = ["text"]

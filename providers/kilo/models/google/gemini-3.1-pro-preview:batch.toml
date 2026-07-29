@@ -1,0 +1,28 @@
+name = "Google: Gemini 3.1 Pro Preview (batch)"
+description = "Gemini 3.1 Pro Preview is Google’s frontier reasoning model, delivering enhanced software engineering performance, improved agentic reliability, and more efficient token usage across complex workflows. Building on the multimodal foundation..."
+family = "gemini"
+release_date = "2026-02-19"
+last_updated = "2026-02-19"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["low", "medium", "high", "xhigh"]
+
+[cost]
+input = 1
+output = 6
+reasoning = 6
+
+[limit]
+context = 1_048_576
+output = 65_536
+
+[modalities]
+input = ["audio", "pdf", "image", "text", "video"]
+output = ["text"]

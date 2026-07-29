@@ -1,0 +1,26 @@
+name = "Google: Gemini 2.5 Flash (batch)"
+description = "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater..."
+family = "gemini"
+release_date = "2025-06-17"
+last_updated = "2025-06-17"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = false
+reasoning_options = []
+
+[cost]
+input = 0.15
+output = 1.25
+reasoning = 1.25
+cache_read = 0.03
+
+[limit]
+context = 1_048_576
+output = 65_535
+
+[modalities]
+input = ["pdf", "image", "text", "audio", "video"]
+output = ["text"]

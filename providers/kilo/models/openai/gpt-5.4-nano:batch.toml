@@ -1,0 +1,28 @@
+name = "OpenAI: GPT-5.4 Nano (batch)"
+description = "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks. It supports text and image inputs and is designed for low-latency..."
+family = "gpt"
+release_date = "2026-03-17"
+last_updated = "2026-03-17"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["none", "low", "medium", "high", "xhigh", "max"]
+
+[cost]
+input = 0.1
+output = 0.625
+cache_read = 0.01
+
+[limit]
+context = 400_000
+output = 128_000
+
+[modalities]
+input = ["pdf", "image", "text"]
+output = ["text"]

@@ -1,0 +1,28 @@
+name = "OpenAI: GPT-5.1 (batch)"
+description = "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5. It uses adaptive reasoning..."
+family = "gpt"
+release_date = "2025-11-13"
+last_updated = "2025-11-13"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["none", "low", "medium", "high", "xhigh", "max"]
+
+[cost]
+input = 0.625
+output = 5
+cache_read = 0.0625
+
+[limit]
+context = 400_000
+output = 128_000
+
+[modalities]
+input = ["image", "text", "pdf"]
+output = ["text"]
